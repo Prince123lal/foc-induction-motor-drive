@@ -1,0 +1,8 @@
+DOL start: peak current 60.4 A, full-load speed 1434.5 rpm (nameplate 1430 rpm)
+V/f: speed before load 1399.1 rpm, minimum after load 1273.9 rpm, speed at full load 1334.7 rpm
+FOC: speed before load 1400.0 rpm, minimum after load 1323.1 rpm, speed at full load 1400.0 rpm
+SVPWM: full-load speed 1400.0 rpm, motor voltage 303.3 V, voltage-limited steps 0
+SPWM: full-load speed 1346.2 rpm, motor voltage 294.0 V, voltage-limited steps 4377
+Rr x0.8: rotor flux at full load 0.737 Wb (target 0.900 Wb)
+Rr x1.0: rotor flux at full load 0.900 Wb (target 0.900 Wb)
+Rr x1.2: rotor flux at full load 1.002 Wb (target 0.900 Wb)
